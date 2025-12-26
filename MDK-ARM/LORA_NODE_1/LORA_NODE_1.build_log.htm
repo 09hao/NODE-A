@@ -5,11 +5,11 @@
 <h2>Tool Versions:</h2>
 IDE-Version: µVision V5.31.0.0
 Copyright (C) 2020 ARM Ltd and ARM Germany GmbH. All rights reserved.
-License Information: nguyen Huu Hao, hcmute, LIC=----
+License Information: Nguyen Huu Hao, HCMUTE, LIC=RC93N-Y3DEE-SB4EJ-UK2CG-77GGY-3HRVP
  
 Tool Versions:
-Toolchain:       MDK-Lite  Version: 5.31.0.0
-Toolchain Path:  D:\APP\Keil_v5\arm\ARM\ARMCC\Bin
+Toolchain:       MDK-ARM Plus  Version: 5.31.0.0
+Toolchain Path:  C:\Keil_v5\ARM\ARMCC\Bin
 C Compiler:      Armcc.exe V5.06 update 6 (build 750)
 Assembler:       Armasm.exe V5.06 update 6 (build 750)
 Linker/Locator:  ArmLink.exe V5.06 update 6 (build 750)
@@ -21,18 +21,20 @@ Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.0.7.0
 Dialog DLL:      TCM.DLL V1.46.0.0
  
 <h2>Project:</h2>
-D:\STM32\LORA_NODE_1\MDK-ARM\LORA_NODE_1.uvprojx
-Project File Date:  10/02/2025
+E:\STM32_NODE A\TEST_LORA_NODE_A+TFT+W25Q32+PZEM\MDK-ARM\LORA_NODE_1.uvprojx
+Project File Date:  12/20/2025
 
 <h2>Output:</h2>
-*** Using Compiler 'V5.06 update 6 (build 750)', folder: 'D:\APP\Keil_v5\arm\ARM\ARMCC\Bin'
+*** Using Compiler 'V5.06 update 6 (build 750)', folder: 'C:\Keil_v5\ARM\ARMCC\Bin'
 Build target 'LORA_NODE_1'
-Note: source file '..\LoRa\LoRa.c' - object file renamed from 'LORA_NODE_1\LoRa.o' to 'LORA_NODE_1\lora_2.o'.
 compiling main.c...
+../Core/Src/main.c(1086): warning:  #550-D: variable "g_replay_from"  was set but never used
+  static uint32_t g_replay_from = 0, g_replay_to = 0, g_replay_cur = 0;
+../Core/Src/main.c: 1 warning, 0 errors
 linking...
-Program Size: Code=27176 RO-data=452 RW-data=408 ZI-data=6408  
+Program Size: Code=51154 RO-data=1254 RW-data=504 ZI-data=9760  
 FromELF: creating hex file...
-"LORA_NODE_1\LORA_NODE_1.axf" - 0 Error(s), 0 Warning(s).
+"LORA_NODE_1\LORA_NODE_1.axf" - 0 Error(s), 1 Warning(s).
 
 <h2>Software Packages used:</h2>
 

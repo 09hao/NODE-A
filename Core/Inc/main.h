@@ -57,12 +57,26 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
+#define QUAT_Pin GPIO_PIN_0
+#define QUAT_GPIO_Port GPIOA
+#define SUOI_Pin GPIO_PIN_1
+#define SUOI_GPIO_Port GPIOA
+#define COI_Pin GPIO_PIN_2
+#define COI_GPIO_Port GPIOA
 #define NSS_Pin GPIO_PIN_4
 #define NSS_GPIO_Port GPIOA
 #define DIO0_Pin GPIO_PIN_0
 #define DIO0_GPIO_Port GPIOB
 #define RST_Pin GPIO_PIN_1
 #define RST_GPIO_Port GPIOB
+#define CS_Pin GPIO_PIN_12
+#define CS_GPIO_Port GPIOB
+#define CSB5_Pin GPIO_PIN_5
+#define CSB5_GPIO_Port GPIOB
+#define DC_Pin GPIO_PIN_6
+#define DC_GPIO_Port GPIOB
+#define RSTB7_Pin GPIO_PIN_7
+#define RSTB7_GPIO_Port GPIOB
 
 /* USER CODE BEGIN Private defines */
 
